@@ -1,0 +1,9 @@
+Distributed Systems — Sample Research Notes
+
+PostgreSQL is a relational database. It stores durable records in tables and supports transactions. In EvalForge, benchmark definitions and evaluation results are stored in PostgreSQL.
+
+Redis acts as the message broker for asynchronous evaluation jobs. Celery workers receive queued jobs and process their evaluation tasks. FastAPI exposes REST endpoints, and the React dashboard periodically polls for job status.
+
+CodeSentinel analyzes Python syntax trees without executing source code. The local language model proposes candidate patches, and the validation engine compares static findings before and after changes. Static improvement does not guarantee behavioral correctness.
+
+KnowledgeVault retrieves document passages using keyword scoring and optional local vector embeddings. It supplies selected passages to a local model and associates answer citations with retrieved evidence. Citation indices are checked, but factual entailment requires human verification.

@@ -1,0 +1,6 @@
+services:
+  knowledgevault:
+    environment:
+      VAULT_MODEL_URL: http://host.docker.internal:11434
+      VAULT_EMBED_MODEL: nomic-embed-text
+      VAULT_CHAT_MODEL: ${VAULT_CHAT_MODEL:-qwen2.5:3b}

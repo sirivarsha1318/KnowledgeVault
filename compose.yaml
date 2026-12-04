@@ -1,0 +1,7 @@
+services:
+  knowledgevault:
+    build: .
+    ports: ["127.0.0.1:8002:8002"]
+    volumes: ["vault:/app/data"]
+volumes:
+  vault:
